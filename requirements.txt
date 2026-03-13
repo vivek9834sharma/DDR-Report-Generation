@@ -1,0 +1,28 @@
+# Core dependencies
+openai>=1.0.0
+anthropic>=0.7.0
+PyPDF2>=3.0.0
+python-docx>=1.0.0
+pytesseract>=0.3.10
+pdf2image>=1.16.0
+Pillow>=10.0.0
+opencv-python>=4.8.0
+numpy>=1.24.0
+reportlab>=4.0.0
+markdown>=3.4.0
+weasyprint>=60.0
+
+# PDF handling
+PyMuPDF>=1.23.0
+pypdf>=3.0.0
+
+# Development tools
+pytest>=7.4.0
+black>=23.0.0
+flake8>=6.1.0
+
+# Optional: For better OCR
+pytesseract
+# Note: You'll also need to install Tesseract OCR separately
+# On Mac: brew install tesseract
+# On Ubuntu: sudo apt-get install tesseract-ocr

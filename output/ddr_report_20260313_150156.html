@@ -1,0 +1,163 @@
+
+        <!DOCTYPE html>
+        <html>
+        <head>
+            <title>Detailed Diagnostic Report</title>
+            <style>
+                body { 
+                    font-family: Arial, sans-serif; 
+                    margin: 40px; 
+                    background-color: #f5f5f5;
+                }
+                .container {
+                    max-width: 1200px;
+                    margin: 0 auto;
+                    background-color: white;
+                    padding: 30px;
+                    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+                    border-radius: 10px;
+                }
+                h1 { 
+                    color: #1e3c72; 
+                    text-align: center;
+                    border-bottom: 3px solid #3498db;
+                    padding-bottom: 20px;
+                }
+                h2 { 
+                    color: #2c3e50; 
+                    border-bottom: 2px solid #3498db; 
+                    padding-bottom: 10px;
+                    margin-top: 30px;
+                }
+                h3 {
+                    color: #34495e;
+                    margin-top: 20px;
+                }
+                .section { 
+                    margin: 30px 0;
+                    padding: 20px;
+                    background-color: #f8f9fa;
+                    border-radius: 8px;
+                }
+                table { 
+                    border-collapse: collapse; 
+                    width: 100%; 
+                    margin: 15px 0;
+                }
+                th { 
+                    background-color: #34495e; 
+                    color: white; 
+                    padding: 12px; 
+                    text-align: left;
+                }
+                td { 
+                    padding: 10px; 
+                    border: 1px solid #ddd; 
+                }
+                tr:nth-child(even) { 
+                    background-color: #f2f2f2; 
+                }
+                .critical { 
+                    color: #c0392b; 
+                    font-weight: bold;
+                    background-color: #fce4e4;
+                    padding: 3px 8px;
+                    border-radius: 3px;
+                }
+                .high { 
+                    color: #e67e22; 
+                    font-weight: bold;
+                    background-color: #fff0e0;
+                    padding: 3px 8px;
+                    border-radius: 3px;
+                }
+                .medium { 
+                    color: #f1c40f; 
+                    font-weight: bold;
+                    background-color: #fef9e7;
+                    padding: 3px 8px;
+                    border-radius: 3px;
+                }
+                .low { 
+                    color: #27ae60; 
+                    font-weight: bold;
+                    background-color: #e8f5e9;
+                    padding: 3px 8px;
+                    border-radius: 3px;
+                }
+                .observation-box {
+                    background-color: white;
+                    border-left: 4px solid #3498db;
+                    padding: 15px;
+                    margin: 15px 0;
+                    border-radius: 0 8px 8px 0;
+                }
+                .metadata {
+                    color: #7f8c8d;
+                    font-size: 0.9em;
+                    text-align: right;
+                    margin-top: 20px;
+                    padding-top: 10px;
+                    border-top: 1px solid #eee;
+                }
+                .missing-info {
+                    background-color: #fff3cd;
+                    border-left: 4px solid #ffc107;
+                    padding: 10px;
+                    margin: 10px 0;
+                }
+                .conflict-info {
+                    background-color: #f8d7da;
+                    border-left: 4px solid #dc3545;
+                    padding: 10px;
+                    margin: 10px 0;
+                }
+            </style>
+        </head>
+        <body>
+            <div class="container">
+                <h1>Detailed Diagnostic Report (DDR)</h1>
+                <p style="text-align: center; color: #666;">Generated: March 13, 2026 at 03:01 PM</p>
+                
+                <div class="section">
+                    <h2>1. Property Issue Summary</h2>
+                    <table><tr><th>Issue</th><th>Location</th><th>Severity</th></tr><tr><td>Electrical panel overheating</td><td>Main Electrical Room</td><td class='high'>high</td></tr></table>
+                </div>
+                
+                <div class="section">
+                    <h2>2. Area-wise Observations</h2>
+                    <div class='observation-box'><h3>📍 Area: Main Electrical Room</h3><p><strong>Observation:</strong> Not Available</p><p><strong>Source:</strong> inspection + thermal</p><p><strong>🌡️ Thermal Findings:</strong> Elevated temperature detected on Circuit Breaker Panel A - 45.2°C (delta 15°C from ambient)</p><p><strong>Temperature:</strong> Min: 30.2°C, Max: 45.2°C, Delta: 15°C</p><p><strong>Root Cause:</strong> Loose connection or overloaded circuit</p><p><strong>Severity:</strong> <span class='high'>high</span></p><p><strong>Recommendations:</strong> Immediate inspection by licensed electrician required</p></div><div class='observation-box'><h3>📍 Area: HVAC Unit 3</h3><p><strong>Observation:</strong> Thermal anomaly detected</p><p><strong>Source:</strong> thermal only</p><p><strong>🌡️ Thermal Findings:</strong> Hot spot detected on compressor electrical connections - 52.8°C</p><p><strong>Temperature:</strong> Min: 35.1°C, Max: 52.8°C, Delta: 17.7°C</p><p><strong>Severity:</strong> <span class='critical'>critical</span></p><p><strong>Recommendations:</strong> Investigate thermal anomaly</p></div>
+                </div>
+                
+                <div class="section">
+                    <h2>3. Probable Root Cause</h2>
+                    <p><strong>Main Electrical Room:</strong> Loose connection or overloaded circuit</p>
+                </div>
+                
+                <div class="section">
+                    <h2>4. Severity Assessment</h2>
+                    <table><tr><th>Area</th><th>Severity</th><th>Reasoning</th></tr><tr><td>Main Electrical Room</td><td class='high'>high</td><td>High severity - requires prompt professional assessment</td></tr><tr><td>HVAC Unit 3</td><td class='critical'>critical</td><td>Critical issue based on thermal anomaly: Hot spot detected on compressor electrical connections - 52.8°C...</td></tr></table>
+                </div>
+                
+                <div class="section">
+                    <h2>5. Recommended Actions</h2>
+                    <p><strong>Main Electrical Room:</strong> Immediate inspection by licensed electrician required</p><p><strong>HVAC Unit 3:</strong> Investigate thermal anomaly</p>
+                </div>
+                
+                <div class="section">
+                    <h2>6. Additional Notes</h2>
+                    <p>No additional notes at this time.</p>
+                </div>
+                
+                <div class="section">
+                    <h2>7. Missing or Unclear Information</h2>
+                    <ul class='missing-info'><li>Root cause not specified for HVAC Unit 3</li></ul>
+                </div>
+                
+                <div class="metadata">
+                    <p>Report generated by DDR Report Generator v1.0</p>
+                </div>
+            </div>
+        </body>
+        </html>
+        

@@ -1,0 +1,21 @@
+THERMAL INSPECTION REPORT
+Date: March 13, 2026
+Inspector: Sarah Johnson
+
+AREA: Main Electrical Room
+Thermal Finding: Elevated temperature detected on Circuit Breaker Panel A
+Temperature Reading: 45.2°C (Delta 15°C from ambient)
+Severity: Critical
+Image Reference: THERMAL_001.jpg
+
+AREA: HVAC Unit 3
+Thermal Finding: Hot spot detected on compressor electrical connections
+Temperature Reading: 52.8°C (Delta 17.7°C from ambient)
+Severity: Critical
+Image Reference: THERMAL_005.jpg
+
+AREA: Main Switchboard
+Thermal Finding: Loose connection detected on phase B
+Temperature Reading: 48.5°C (Delta 12°C from ambient)
+Severity: High
+Image Reference: THERMAL_008.jpg

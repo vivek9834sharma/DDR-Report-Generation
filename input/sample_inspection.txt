@@ -1,0 +1,22 @@
+INSPECTION REPORT
+Date: March 13, 2026
+Inspector: John Smith
+Property: 123 Main Street
+
+AREA: Main Electrical Room
+Observation: Circuit breaker panel shows signs of overheating. Discoloration on panel face.
+Severity: High
+Root Cause: Loose connection or overloaded circuit
+Recommendation: Immediate inspection by licensed electrician required
+
+AREA: HVAC Unit 3
+Observation: Unusual noise coming from the unit. Vibration detected during operation.
+Severity: Medium
+Root Cause: Worn bearings
+Recommendation: Schedule maintenance within 2 weeks
+
+AREA: Roof
+Observation: Small leak near the north edge during rain.
+Severity: Medium
+Root Cause: Damaged flashing
+Recommendation: Repair flashing and monitor
